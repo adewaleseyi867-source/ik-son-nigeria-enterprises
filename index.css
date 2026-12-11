@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --navy:#071226;
+  --navy-2:#0B1E3A;
+  --navy-3:#122A4D;
+  --surface:#FFFFFF;
+  --surface-2:#F3F5F8;
+  --ink:#0A172A;
+  --muted:#5B6B82;
+  --yellow:#FFC400;
+  --orange:#FF6B1A;
+  --line:#DCE3EC;
+  --success:#0E9A6B;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--navy);
+  color:var(--ink);
+  font-family:'Manrope',system-ui,-apple-system,Segoe UI,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.font-display{font-family:'Sora','Manrope',system-ui,sans-serif}
+::selection{background:var(--yellow);color:#071226}
+a{color:inherit}
+button{font-family:inherit}
+.hero-grid{
+  background-image:linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
+  background-size:44px 44px;
+  mask-image:linear-gradient(to bottom, black 55%, transparent 100%);
+}
+.glow{box-shadow:0 18px 50px rgba(255,107,26,.22)}
+.card-hover{transition:transform .2s ease, box-shadow .2s ease}
+.card-hover:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(7,18,38,.12)}
+input,select,textarea{font-family:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--yellow);outline-offset:1px;border-color:var(--yellow)}
